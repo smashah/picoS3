@@ -106,3 +106,9 @@ dist
 
 
 **.ignore.**
+
+# Local secrets
+.dev.vars
+.dev.vars.*
+.runtimeconfig*.json
+!.dev.vars.example
